@@ -1,0 +1,2 @@
+"Selected_Superior_Method","Date_of_Data_Access","Latest_TUIK_Observation","Forecast_Target_Period","Forecasted_Value","Accuracy_MAPE","Accuracy_MAD","Accuracy_MSE"
+"Exponential Smoothing (Alpha = 0.5)","2026-06-01","Feb 2026 (7.06)","March 2026",5.6132,349.4264,7.327,100.8891
